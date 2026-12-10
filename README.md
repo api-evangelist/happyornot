@@ -113,6 +113,45 @@ Model Context Protocol servers that expose the API to agents.
 
 - [happyornot](https://apis.io/servers/happyornot/happyornot/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HappyOrNot Agentic Access](https://apis.io/agentic-access/happyornot/happyornot-agentic-access/)
+
+#### JSON Schema (22)
+
+The data models the API reads and writes.
+
+- [Alert](https://apis.io/schemas/happyornot/happyornot-alert/)
+- [AlertComment](https://apis.io/schemas/happyornot/happyornot-alert-comment/)
+- [AlertSpecification](https://apis.io/schemas/happyornot/happyornot-alert-specification/)
+- [ButtonFeedback](https://apis.io/schemas/happyornot/happyornot-button-feedback/)
+- [CompanyCustomDataField](https://apis.io/schemas/happyornot/happyornot-company-custom-data-field/)
+- [ContactDetails](https://apis.io/schemas/happyornot/happyornot-contact-details/)
+- [CustomDataField](https://apis.io/schemas/happyornot/happyornot-custom-data-field/)
+- [Demographics](https://apis.io/schemas/happyornot/happyornot-demographics/)
+- [ExperiencePoint](https://apis.io/schemas/happyornot/happyornot-experience-point/)
+- [FollowupFeedback](https://apis.io/schemas/happyornot/happyornot-followup-feedback/)
+- [FollowupOption](https://apis.io/schemas/happyornot/happyornot-followup-option/)
+- [FollowupOptionLocalization](https://apis.io/schemas/happyornot/happyornot-followup-option-localization/)
+- [FollowupQuestion](https://apis.io/schemas/happyornot/happyornot-followup-question/)
+- [FollowupQuestionLocalization](https://apis.io/schemas/happyornot/happyornot-followup-question-localization/)
+- [Metadata](https://apis.io/schemas/happyornot/happyornot-metadata/)
+- [Question](https://apis.io/schemas/happyornot/happyornot-question/)
+- [QuestionLocalization](https://apis.io/schemas/happyornot/happyornot-question-localization/)
+- [Smiley](https://apis.io/schemas/happyornot/happyornot-smiley/)
+- [Survey](https://apis.io/schemas/happyornot/happyornot-survey/)
+- [TextFeedback](https://apis.io/schemas/happyornot/happyornot-text-feedback/)
+- [TokenIntrospection](https://apis.io/schemas/happyornot/happyornot-token-introspection/)
+- [User](https://apis.io/schemas/happyornot/happyornot-user/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Happyornot Context](https://apis.io/jsonld/happyornot/happyornot-context/)
+
 #### Collections (21)
 
 Postman and Open Collection request collections.
@@ -143,14 +182,32 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Happyornot Openapi Overlay](https://apis.io/overlays/happyornot/happyornot-openapi-overlay/)
+- [HappyOrNot Openapi Overlay](https://apis.io/overlays/happyornot/happyornot-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HappyOrNot API Rules](https://apis.io/rules/happyornot/happyornot-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Happyornot Authentication](https://apis.io/security/happyornot/happyornot-authentication/)
-- [Happyornot Domain Security](https://apis.io/security/happyornot/happyornot-domain-security/)
+- [HappyOrNot Authentication](https://apis.io/security/happyornot/happyornot-authentication/)
+- [HappyOrNot Domain Security](https://apis.io/security/happyornot/happyornot-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [HappyOrNot Plans Pricing](https://apis.io/plans/happyornot/happyornot-plans-pricing/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [HappyOrNot Finops](https://apis.io/finops/happyornot/happyornot-finops/)
 
 ## Where to find this API
 
@@ -170,18 +227,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 49.6 |
-| Contract governance | 4.5 |
-| Operational transparency | 26.3 |
+| Contract quality | 57.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 31.6 |
+| Access clarity | 53.2 |
 
-**Agent readiness 20.9** — agent-aware
+**Agent readiness 28.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -191,8 +248,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
@@ -206,8 +263,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/happyornot/](https://apis.io/providers/happyornot/).
 
